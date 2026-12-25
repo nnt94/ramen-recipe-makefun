@@ -51,7 +51,9 @@
 // the freed characters buy the noodle type the brief asks
 // for ("wavy", the miso-ramen standard, 90 seconds fresh)
 // plus corn beside the scallions and jammy egg. Sesame oil
-// stays quantified at 1 tsp. Final line spends 199 of the
+// stays quantified at 1 tsp. A last pass spent the spare
+// characters on "dry" — scorching miso in oil fries it, the
+// trick only works in a dry pan — for a final 199 of the
 // 200 budget; every clause is either a quantity, a timing,
 // or the trick — nothing is slogan.
 
@@ -60,7 +62,7 @@ import { dirname } from 'node:path';
 
 const MAX_CHARACTERS = 200;
 const LINE =
-  'Simmer 250g chicken wings, kombu, ginger in 600ml water 40 min; scorch 2 tbsp miso till brick-red, whisk in with 1 tsp sesame oil; add 120g wavy noodles boiled 90 sec, corn, scallions, jammy egg.';
+  'Simmer 250g chicken wings, kombu, ginger in 600ml water 40 min; scorch 2 tbsp miso dry till brick-red, whisk in with 1 tsp sesame oil; add 120g wavy noodles boiled 90 sec, corn, scallions, jammy egg.';
 
 function validateEntry(text: string): number {
   const count = [...text].length; // code points, not UTF-16 units
